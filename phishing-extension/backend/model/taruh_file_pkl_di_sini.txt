@@ -1,0 +1,1 @@
+Taruh model_url.pkl dan model_email.pkl (hasil dari Colab) di folder ini.
