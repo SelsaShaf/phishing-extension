@@ -1,6 +1,6 @@
 # Deteksi Phishing Email dan URL (Extension Chrome)
 
-Pendeteksi phishing pada email Gmail dan URL menggunakan dua lapisan: Naive Bayes (TF-IDF) dan LLM Gemini.
+Pendeteksi phishing pada email Gmail dan URL menggunakan dua lapisan: Naive Bayes (TF-IDF) dan LLM.
 
 ## Cara Kerja
 1. Extension mengirim URL atau isi email ke backend Flask.
